@@ -1,7 +1,6 @@
 version: 2
-
 updates:
-  - package-ecosystem: "pip"
-    directory: "/"
+  - package-ecosystem: "pip"  # What? Python dependencies
+    directory: "/"            # Where? The repository root
     schedule:
-      interval: "daily"
+      interval: "daily"       # When? Every weekday
